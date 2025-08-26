@@ -1,0 +1,4 @@
+languageCode = 'en-us'
+title = 'My New Hugo Site'
+theme = "ananke"
+baseURL = "https://github.com/jeanmasso/hugo-pages-demo/"
